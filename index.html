@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tailwind v4 Dashboard</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="min-h-screen overflow-x-hidden bg-[radial-gradient(circle_at_top,_#e0f2fe,_#f8fafc_38%,_#f1f5f9_100%)] text-slate-900">
+    <main class="mx-auto max-w-7xl px-3 py-6 sm:px-6 sm:py-10 lg:px-8">
+      <div class="lg:grid lg:grid-cols-[240px_1fr] lg:gap-6">
+        <aside class="mb-6 rounded-2xl bg-white/95 p-4 shadow-sm ring-1 ring-slate-200 lg:sticky lg:top-6 lg:mb-0 lg:h-fit">
+          <p class="text-[10px] font-bold uppercase tracking-[0.18em] text-sky-700">Navigation</p>
+          <nav class="mt-3 space-y-1 text-sm">
+            <a href="#dashboard" data-nav-target="dashboard" class="block rounded-lg px-3 py-2 text-slate-700 transition hover:bg-slate-100">Dashboard</a>
+            <a href="#partnerships" data-nav-target="partnerships" class="block rounded-lg px-3 py-2 text-slate-700 transition hover:bg-slate-100">Partnerships</a>
+            <a href="#earnings" data-nav-target="earnings" class="block rounded-lg px-3 py-2 text-slate-700 transition hover:bg-slate-100">Earnings</a>
+            <a href="#contact" data-nav-target="contact" class="block rounded-lg px-3 py-2 text-slate-700 transition hover:bg-slate-100">Contact</a>
+          </nav>
+        </aside>
+
+        <div>
+      <header id="dashboard" class="mb-6 rounded-2xl bg-white/95 p-4 shadow-sm ring-1 ring-slate-200 sm:p-6">
+        <p class="text-xs font-semibold uppercase tracking-wider text-sky-700">Tailwind CSS v4</p>
+        <h1 class="mt-2 text-2xl font-bold sm:text-3xl">Brand Dashboard</h1>
+        <p class="mt-1 text-sm text-slate-600">Professional ad reporting with a playful, creator-friendly pulse.</p>
+      </header>
+
+      <section id="partnerships" class="mb-6 rounded-2xl bg-white p-4 shadow-sm ring-1 ring-slate-200">
+        <div class="flex items-center justify-between">
+          <h2 class="text-xs font-bold uppercase tracking-wide text-sky-700">Business context</h2>
+          <span class="rounded-full bg-sky-100 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-sky-700">Commission model</span>
+        </div>
+        <div class="mt-3 grid gap-2 text-xs sm:grid-cols-2 lg:grid-cols-3">
+          <div class="rounded-lg bg-slate-50 p-2 ring-1 ring-slate-200">
+            <p class="font-semibold">Product A</p>
+            <p class="text-slate-600">Price: EUR 50</p>
+            <p class="text-emerald-700">Commission per sale: EUR 7.50</p>
+          </div>
+          <div class="rounded-lg bg-slate-50 p-2 ring-1 ring-slate-200">
+            <p class="font-semibold">Product B</p>
+            <p class="text-slate-600">Price: EUR 120</p>
+            <p class="text-emerald-700">Commission per sale: EUR 18.00</p>
+          </div>
+          <div class="rounded-lg bg-slate-50 p-2 ring-1 ring-slate-200">
+            <p class="font-semibold">Product C</p>
+            <p class="text-slate-600">Price: EUR 80</p>
+            <p class="text-emerald-700">Commission per sale: EUR 12.00</p>
+          </div>
+        </div>
+        <p class="mt-2 text-xs text-slate-600">All commission metrics in this dashboard are based on a fixed 15% commission rate per sale.</p>
+      </section>
+
+      <section class="mb-6 grid gap-3 md:grid-cols-2 xl:grid-cols-3">
+        <article class="rounded-2xl bg-white p-4 shadow-sm ring-1 ring-slate-200">
+          <div class="mb-2 flex items-center justify-between">
+            <p class="text-[10px] font-bold uppercase tracking-wide text-sky-700">Commission trend</p>
+            <span class="text-[10px] text-slate-500">Last 7 days</span>
+          </div>
+          <svg viewBox="0 0 260 90" class="h-24 w-full">
+            <polyline fill="none" stroke="#cbd5e1" stroke-width="1" points="0,70 260,70" />
+            <polyline fill="none" stroke="#cbd5e1" stroke-width="1" points="0,45 260,45" />
+            <polyline fill="none" stroke="#0ea5e9" stroke-width="3" points="8,66 45,58 82,62 119,49 156,42 193,31 230,20" />
+            <circle cx="230" cy="20" r="4" fill="#0ea5e9" />
+          </svg>
+          <p class="text-xs text-slate-600">Upward trend with strongest growth in the last 2 days.</p>
+        </article>
+
+        <article class="rounded-2xl bg-white p-4 shadow-sm ring-1 ring-slate-200">
+          <div class="mb-2 flex items-center justify-between">
+            <p class="text-[10px] font-bold uppercase tracking-wide text-sky-700">Revenue share by product</p>
+            <span class="text-[10px] text-slate-500">A/B/C</span>
+          </div>
+          <div class="flex items-center gap-3">
+            <svg viewBox="0 0 42 42" class="h-24 w-24 -rotate-90">
+              <circle cx="21" cy="21" r="15.915" fill="none" stroke="#e2e8f0" stroke-width="6"></circle>
+              <circle cx="21" cy="21" r="15.915" fill="none" stroke="#10b981" stroke-width="6" stroke-dasharray="55 45" stroke-linecap="round"></circle>
+              <circle cx="21" cy="21" r="15.915" fill="none" stroke="#0ea5e9" stroke-width="6" stroke-dasharray="30 70" stroke-dashoffset="-55" stroke-linecap="round"></circle>
+              <circle cx="21" cy="21" r="15.915" fill="none" stroke="#f59e0b" stroke-width="6" stroke-dasharray="15 85" stroke-dashoffset="-85" stroke-linecap="round"></circle>
+            </svg>
+            <div class="space-y-1 text-xs">
+              <p><span class="inline-block h-2 w-2 rounded-full bg-emerald-500"></span> Product A 55%</p>
+              <p><span class="inline-block h-2 w-2 rounded-full bg-sky-500"></span> Product B 30%</p>
+              <p><span class="inline-block h-2 w-2 rounded-full bg-amber-500"></span> Product C 15%</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="rounded-2xl bg-white p-4 shadow-sm ring-1 ring-slate-200">
+          <div class="mb-2 flex items-center justify-between">
+            <p class="text-[10px] font-bold uppercase tracking-wide text-sky-700">Platform comparison</p>
+            <span class="text-[10px] text-slate-500">ROI vs conversion</span>
+          </div>
+          <div class="grid grid-cols-3 items-end gap-3">
+            <div class="text-center text-[10px]">
+              <div class="mx-auto mb-1 h-14 w-4 rounded-t bg-sky-500"></div>
+              <div class="mx-auto mb-1 h-10 w-4 rounded-t bg-sky-200"></div>
+              <p>IG</p>
+            </div>
+            <div class="text-center text-[10px]">
+              <div class="mx-auto mb-1 h-16 w-4 rounded-t bg-emerald-500"></div>
+              <div class="mx-auto mb-1 h-12 w-4 rounded-t bg-emerald-200"></div>
+              <p>TT</p>
+            </div>
+            <div class="text-center text-[10px]">
+              <div class="mx-auto mb-1 h-11 w-4 rounded-t bg-amber-500"></div>
+              <div class="mx-auto mb-1 h-8 w-4 rounded-t bg-amber-200"></div>
+              <p>YT</p>
+            </div>
+          </div>
+          <p class="mt-2 text-xs text-slate-600">Dark bar = ROI, light bar = conversion efficiency.</p>
+        </article>
+      </section>
+
+      <section class="grid gap-3 md:grid-cols-2">
+        <article class="rounded-2xl bg-white p-4 shadow-sm ring-1 ring-slate-200">
+          <p class="text-[10px] font-bold uppercase tracking-wide text-sky-700">Performance snapshot</p>
+          <div class="mt-3 grid gap-2 text-xs sm:grid-cols-2">
+            <div class="rounded-lg bg-slate-50 p-2"><p class="text-slate-500">Commissions generated</p><p class="text-xl font-bold">$26,120</p></div>
+            <div class="rounded-lg bg-slate-50 p-2"><p class="text-slate-500">Best platform return</p><p class="text-xl font-bold">3.4x</p></div>
+            <div class="rounded-lg bg-slate-50 p-2"><p class="text-slate-500">Conversions / reach</p><p class="text-xl font-bold">0.42%</p></div>
+            <div class="rounded-lg bg-slate-50 p-2"><p class="text-slate-500">Top product</p><p class="text-xl font-bold">Product A</p></div>
+          </div>
+        </article>
+
+        <article class="rounded-2xl bg-white p-4 shadow-sm ring-1 ring-slate-200">
+          <div class="flex items-center justify-between">
+            <p class="text-[10px] font-bold uppercase tracking-wide text-sky-700">Revenue by product</p>
+            <span class="rounded-full bg-emerald-100 px-2 py-0.5 text-[10px] font-semibold text-emerald-700">Healthy mix</span>
+          </div>
+          <div class="mt-3 space-y-2 text-xs">
+            <div><div class="mb-1 flex justify-between"><span>Product A</span><span class="font-semibold">$12.4k</span></div><div class="h-2 rounded bg-slate-100"><div class="h-2 w-[88%] rounded bg-emerald-500"></div></div></div>
+            <div><div class="mb-1 flex justify-between"><span>Product B</span><span class="font-semibold">$8.9k</span></div><div class="h-2 rounded bg-slate-100"><div class="h-2 w-[63%] rounded bg-sky-500"></div></div></div>
+            <div><div class="mb-1 flex justify-between"><span>Product C</span><span class="font-semibold">$4.3k</span></div><div class="h-2 rounded bg-slate-100"><div class="h-2 w-[31%] rounded bg-amber-500"></div></div></div>
+          </div>
+        </article>
+      </section>
+
+      <section id="earnings" class="mt-6 rounded-2xl bg-white p-4 shadow-sm sm:p-5">
+        <h2 class="text-lg font-bold">Drivers</h2>
+        <div class="mt-4 grid gap-3 md:grid-cols-3">
+          <article class="rounded-xl bg-slate-50 p-3 ring-1 ring-slate-200">
+            <p class="text-[10px] font-bold uppercase tracking-wide text-sky-700">Funnel and conversion efficiency</p>
+            <div class="mt-2 space-y-1.5 text-xs">
+              <div class="flex justify-between"><span>Awareness</span><span>45,000</span></div>
+              <div class="h-2 rounded bg-slate-100"><div class="h-2 w-full rounded bg-sky-400"></div></div>
+              <div class="flex justify-between"><span>Decision</span><span>3,200</span></div>
+              <div class="h-2 rounded bg-slate-100"><div class="h-2 w-[7%] rounded bg-sky-600"></div></div>
+              <p class="pt-1 text-slate-600">Conversions/reach: <span class="font-semibold text-slate-900">0.42%</span></p>
+            </div>
+          </article>
+
+          <article class="rounded-xl bg-slate-50 p-3 ring-1 ring-slate-200">
+            <p class="text-[10px] font-bold uppercase tracking-wide text-sky-700">Platform return and engagement</p>
+            <div class="mt-2 space-y-2 text-xs">
+              <div><div class="mb-1 flex justify-between"><span>TikTok</span><span class="font-semibold">3.4x | 5.2%</span></div><div class="h-2 rounded bg-slate-100"><div class="h-2 w-[86%] rounded bg-emerald-500"></div></div></div>
+              <div><div class="mb-1 flex justify-between"><span>Instagram</span><span class="font-semibold">2.8x | 4.8%</span></div><div class="h-2 rounded bg-slate-100"><div class="h-2 w-[70%] rounded bg-sky-500"></div></div></div>
+              <div><div class="mb-1 flex justify-between"><span>YouTube</span><span class="font-semibold">2.1x | 3.9%</span></div><div class="h-2 rounded bg-slate-100"><div class="h-2 w-[52%] rounded bg-amber-500"></div></div></div>
+            </div>
+          </article>
+
+          <article class="rounded-xl bg-slate-50 p-3 ring-1 ring-slate-200">
+            <p class="text-[10px] font-bold uppercase tracking-wide text-sky-700">Product and content impact</p>
+            <div class="mt-2 space-y-2 text-xs">
+              <div><div class="mb-1 flex justify-between"><span>Product A engagement</span><span>6.1%</span></div><div class="h-2 rounded bg-slate-100"><div class="h-2 w-[85%] rounded bg-emerald-500"></div></div></div>
+              <div><div class="mb-1 flex justify-between"><span>Product B engagement</span><span>4.4%</span></div><div class="h-2 rounded bg-slate-100"><div class="h-2 w-[61%] rounded bg-sky-500"></div></div></div>
+              <div><div class="mb-1 flex justify-between"><span>Product C engagement</span><span>3.2%</span></div><div class="h-2 rounded bg-slate-100"><div class="h-2 w-[44%] rounded bg-amber-500"></div></div></div>
+              <p class="pt-1 text-slate-600">Content volume: <span class="font-semibold text-slate-900">Posts 34 | Stories 32 | Reels+Videos 84</span></p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="mt-6 rounded-2xl bg-white p-4 shadow-sm sm:p-5">
+        <div class="flex items-center justify-between">
+          <h2 class="text-lg font-bold">Operational Details (compressed)</h2>
+          <span class="rounded-full bg-slate-100 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-slate-600">Auto-monitor</span>
+        </div>
+
+        <div class="mt-4 grid gap-3 md:grid-cols-2">
+          <article class="min-w-0 rounded-xl border border-slate-200 p-3">
+            <p class="text-[10px] font-bold uppercase tracking-wide text-sky-700">Products: commission vs ROI</p>
+            <div class="mt-2 space-y-2 text-xs">
+              <div class="flex items-center justify-between"><span>A</span><span>$12.4k | ROI 218%</span></div>
+              <div class="h-2 rounded bg-slate-100"><div class="h-2 w-[89%] rounded bg-emerald-500"></div></div>
+              <div class="flex items-center justify-between"><span>B</span><span>$8.9k | ROI 171%</span></div>
+              <div class="h-2 rounded bg-slate-100"><div class="h-2 w-[64%] rounded bg-sky-500"></div></div>
+              <div class="flex items-center justify-between"><span>C</span><span>$4.3k | ROI 104%</span></div>
+              <div class="h-2 rounded bg-slate-100"><div class="h-2 w-[32%] rounded bg-amber-500"></div></div>
+            </div>
+          </article>
+
+          <article class="min-w-0 rounded-xl border border-slate-200 p-3">
+            <p class="text-[10px] font-bold uppercase tracking-wide text-sky-700">Platforms: reach, engagement, conversion</p>
+            <table class="mt-2 min-w-full text-xs">
+              <thead class="text-slate-500">
+                <tr>
+                  <th class="py-1 text-left">Platform</th>
+                  <th class="py-1 text-left">Reach</th>
+                  <th class="py-1 text-left">Eng</th>
+                  <th class="py-1 text-left">Conv</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-100">
+                <tr><td class="py-1">IG</td><td class="py-1">482k</td><td class="py-1">4.8%</td><td class="py-1">1,280</td></tr>
+                <tr><td class="py-1">TT</td><td class="py-1">530k</td><td class="py-1">5.2%</td><td class="py-1">1,640</td></tr>
+                <tr><td class="py-1">YT</td><td class="py-1">210k</td><td class="py-1">3.9%</td><td class="py-1">760</td></tr>
+              </tbody>
+            </table>
+            <p class="mt-2 text-[10px] font-semibold text-emerald-700">Best platform by return: TikTok</p>
+          </article>
+
+          <article class="min-w-0 rounded-xl border border-slate-200 p-3">
+            <p class="text-[10px] font-bold uppercase tracking-wide text-sky-700">Campaign timeline and momentum</p>
+            <div class="mt-2 space-y-2 text-xs">
+              <div class="rounded bg-slate-50 p-2">Mar 01-15 | A+B | $24.9k | High</div>
+              <div class="rounded bg-slate-50 p-2">Mar 16-22 | B | $19.4k | Medium</div>
+              <div class="rounded bg-slate-50 p-2">Mar 23-31 | C | $13.8k | Low</div>
+              <p class="pt-1 text-slate-600">Most scalable combo: <span class="font-semibold text-slate-900">Product A + TikTok</span></p>
+            </div>
+          </article>
+        </div>
+
+        <div class="mt-4 grid gap-3 lg:grid-cols-2">
+          <article class="min-w-0 rounded-xl border border-slate-200 bg-slate-50 p-3">
+            <p class="text-[10px] font-bold uppercase tracking-wide text-sky-700">Alerts</p>
+            <ul class="mt-2 space-y-1.5 text-xs">
+              <li class="rounded bg-rose-50 px-2 py-1 text-rose-700">Sharp conversion drop: Product C -28% WoW</li>
+              <li class="rounded bg-emerald-50 px-2 py-1 text-emerald-700">Conversion spike: TikTok +34% in 48h</li>
+              <li class="rounded bg-amber-50 px-2 py-1 text-amber-700">Performance anomaly: YT engagement stable, conversions -11%</li>
+            </ul>
+          </article>
+
+          <article class="min-w-0 rounded-xl border border-slate-200 bg-slate-50 p-3">
+            <div class="flex items-center justify-between">
+              <p class="text-[10px] font-bold uppercase tracking-wide text-sky-700">Filtered top lists</p>
+              <div class="flex gap-1 text-[10px]">
+                <span class="rounded bg-sky-100 px-2 py-0.5 font-semibold text-sky-700">7D</span>
+                <span class="rounded bg-slate-100 px-2 py-0.5 font-semibold text-slate-600">30D</span>
+              </div>
+            </div>
+            <div class="mt-2 grid gap-2 text-xs sm:grid-cols-2">
+              <div class="rounded bg-white p-2 ring-1 ring-slate-200"><p class="font-semibold">Top products</p><p class="text-slate-600">A, B, C</p></div>
+              <div class="rounded bg-white p-2 ring-1 ring-slate-200"><p class="font-semibold">Top platforms</p><p class="text-slate-600">TikTok, Instagram, YouTube</p></div>
+              <div class="rounded bg-white p-2 ring-1 ring-slate-200"><p class="font-semibold">Top campaigns</p><p class="text-slate-600">Spring, Reactivation, Social</p></div>
+              <div class="rounded bg-white p-2 ring-1 ring-slate-200"><p class="font-semibold">Improvement opportunities</p><p class="text-slate-600">Product C funnel, YT CTA</p></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="mt-6 rounded-2xl bg-white p-4 shadow-sm ring-1 ring-slate-200 sm:p-5">
+        <div class="flex items-center justify-between">
+          <h2 class="text-lg font-bold">Contact</h2>
+          <span class="rounded-full bg-sky-100 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-sky-700">Partnership desk</span>
+        </div>
+        <div class="mt-4 grid gap-3 text-xs sm:grid-cols-2 lg:grid-cols-4">
+          <div class="rounded-lg bg-slate-50 p-3 ring-1 ring-slate-200">
+            <p class="text-slate-500">Partnership email</p>
+            <p class="mt-1 font-semibold">partnerships@shaunmedia.co</p>
+          </div>
+          <div class="rounded-lg bg-slate-50 p-3 ring-1 ring-slate-200">
+            <p class="text-slate-500">Primary contact</p>
+            <p class="mt-1 font-semibold">Shaun Team Operations</p>
+          </div>
+          <div class="rounded-lg bg-slate-50 p-3 ring-1 ring-slate-200">
+            <p class="text-slate-500">Response time</p>
+            <p class="mt-1 font-semibold">Under 24 hours</p>
+          </div>
+          <div class="rounded-lg bg-slate-50 p-3 ring-1 ring-slate-200">
+            <p class="text-slate-500">Preferred channel</p>
+            <p class="mt-1 font-semibold">Email + dashboard note</p>
+          </div>
+        </div>
+      </section>
+        </div>
+      </div>
+    </main>
+    <script>
+      (() => {
+        const trackedIds = ["dashboard", "partnerships", "earnings", "contact"];
+        const activeClasses = ["bg-sky-100", "font-semibold", "text-sky-800"];
+
+        const sections = trackedIds
+          .map((id) => document.getElementById(id))
+          .filter(Boolean);
+
+        const links = trackedIds
+          .map((id) => document.querySelector(`[data-nav-target="${id}"]`))
+          .filter(Boolean);
+
+        if (sections.length === 0 || links.length === 0) {
+          return;
+        }
+
+        const setActiveLink = (activeId) => {
+          for (const link of links) {
+            const isActive = link.dataset.navTarget === activeId;
+
+            for (const className of activeClasses) {
+              link.classList.toggle(className, isActive);
+            }
+
+            link.classList.toggle("text-slate-700", !isActive);
+            link.classList.toggle("hover:bg-slate-100", !isActive);
+
+            if (isActive) {
+              link.setAttribute("aria-current", "page");
+            } else {
+              link.removeAttribute("aria-current");
+            }
+          }
+        };
+
+        const getActiveSectionId = () => {
+          const offset = 140;
+          const scrollPosition = window.scrollY + offset;
+          let activeSection = sections[0];
+
+          for (const section of sections) {
+            if (scrollPosition >= section.offsetTop) {
+              activeSection = section;
+            }
+          }
+
+          return activeSection.id;
+        };
+
+        const syncActiveState = () => setActiveLink(getActiveSectionId());
+
+        window.addEventListener("scroll", syncActiveState, { passive: true });
+        window.addEventListener("resize", syncActiveState);
+
+        for (const link of links) {
+          link.addEventListener("click", () => {
+            setActiveLink(link.dataset.navTarget);
+          });
+        }
+
+        syncActiveState();
+      })();
+    </script>
+  </body>
+</html>
